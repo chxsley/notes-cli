@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# виртуальное окружение
+.venv/
+
+# папки IDE
+.idea/
+.vscode/
+
+# результаты работы утилиты
+data/output.json
+data/app.log
+
+# покрытие кода и профилирование
+.coverage
+htmlcov/
+*.prof
+*.out
